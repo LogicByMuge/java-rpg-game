@@ -1,0 +1,23 @@
+# NetBeans specific
+nbproject/private
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled output
+target/
+out/

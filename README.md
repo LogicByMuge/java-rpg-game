@@ -9,9 +9,9 @@ A turn-based RPG combat system featuring different character classes with unique
 - Defense and damage calculation system
 
 ## Classes Implemented
-- Warrior - Tank with high HP and defense
-- Mage - Spellcaster with high intelligence
-- Archer - Balanced ranged attacker
+- ✅ Warrior - Tank with high HP and defense
+- 🔳 Mage - Spellcaster with high intelligence
+- 🔳 Archer - Balanced ranged attacker
 
 ## How to Run
 1. Open in NetBeans

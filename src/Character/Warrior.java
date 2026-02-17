@@ -14,11 +14,11 @@ package Character;
     public Warrior(String name) {
         super(
             name,
-            120,  // maxHealth - highest
-            30,   // maxMana - lowest
+            120,  // maxHealth
+            30,   // maxMana
             12,   // strength
             4,    // intelligence
-            10,   // defense - highest
+            10,   // defense
             6     // speed
         );
     }

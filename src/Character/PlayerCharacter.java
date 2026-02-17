@@ -34,7 +34,7 @@ public abstract class PlayerCharacter extends Character {
     
     public abstract int getSpecialAbilityCost();
     
-    void gainExperience(int exp) {
+    public void gainExperience(int exp) {
         experience += exp;
         System.out.println(getName() + " gained " + exp + " experience!");
         while (checkLevelUp()) {

@@ -8,6 +8,6 @@ package Character;
  *
  * @author User
  */
-public class Enemy extends Character{
+public class Enemy {
     
 }

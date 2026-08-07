@@ -1,3 +1,7 @@
+## Status
+
+⏸️ On hold — paused while I focus on Java fundamentals and DSA practice. Will pick this back up later.
+
 # Java RPG Game
 
 A turn-based RPG combat system featuring different character classes with unique abilities.
